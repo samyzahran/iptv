@@ -1,0 +1,22 @@
+
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea
+/caches
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.ap_*
+
+# Gradle
+.gradle/
+build/
+
+# Signing
+*.keystore
+*.jks
+*.keystore.properties

@@ -1,0 +1,3 @@
+
+rootProject.name = "SamiZahranIPTV"
+include(":app")
